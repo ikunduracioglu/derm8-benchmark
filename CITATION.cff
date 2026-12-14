@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "A Leakage-Controlled Multi-Dataset Benchmark for Eight-Class Dermoscopic Skin Lesion Classification"
+type: dataset
+version: "1.0"
+authors:
+  - family-names: Kunduracioglu
+    given-names: Ismail
+    orcid: "https://orcid.org/0000-0002-4270-2153"
+    affiliation: "Igdir University"
+  - family-names: Pacal
+    given-names: Ishak
+    orcid: "https://orcid.org/0000-0001-6670-2169"
+    affiliation: "Igdir University"
+keywords:
+  - dermoscopy
+  - skin lesion classification
+  - benchmark
+  - data leakage
+  - domain shift

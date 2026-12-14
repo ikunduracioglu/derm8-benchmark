@@ -1,0 +1,107 @@
+{
+  "paper": "P1",
+  "task": "8-class",
+  "image_type": "dermoscopic",
+
+  "datasets": {
+    "ISIC2019": "CSV/ISIC2019_metadata.csv",
+    "DERM12345": "CSV/DERM12345_metadata.csv",
+    "MILK10K": "CSV/MILK10K_metadata.csv",
+    "DERM7PT": "CSV/DERM7PT_metadata.csv",
+    "HIBA": "CSV/HIBA_metadata_alltest.csv",
+    "MCRSL": "CSV/MCRSL_metadata_alltest.csv"
+  },
+
+  "experiments": {
+
+    "LODO1_ISIC2019": {
+      "train": [
+        "DERM12345",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "validation": [
+        "DERM12345",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "test": [
+        "ISIC2019"
+      ]
+    },
+
+    "LODO2_DERM12345": {
+      "train": [
+        "ISIC2019",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "validation": [
+        "ISIC2019",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "test": [
+        "DERM12345"
+      ]
+    },
+
+    "LODO3_MILK10K": {
+      "train": [
+        "ISIC2019",
+        "DERM12345",
+        "DERM7PT"
+      ],
+      "validation": [
+        "ISIC2019",
+        "DERM12345",
+        "DERM7PT"
+      ],
+      "test": [
+        "MILK10K"
+      ]
+    },
+
+    "LODO4_DERM7PT": {
+      "train": [
+        "ISIC2019",
+        "DERM12345",
+        "MILK10K"
+      ],
+      "validation": [
+        "ISIC2019",
+        "DERM12345",
+        "MILK10K"
+      ],
+      "test": [
+        "DERM7PT"
+      ]
+    },
+
+    "P1_ALL_DERMO": {
+      "train": [
+        "ISIC2019",
+        "DERM12345",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "validation": [
+        "ISIC2019",
+        "DERM12345",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "test": [
+        "ISIC2019",
+        "DERM12345",
+        "MILK10K",
+        "DERM7PT"
+      ],
+      "external_test": [
+        "HIBA",
+        "MCRSL"
+      ]
+    }
+  }
+}
+
